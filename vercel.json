@@ -1,5 +1,5 @@
 {
   "functions": {
-    "api/webhook.js": { "maxDuration": 30 }
+    "webhook.js": { "maxDuration": 30 }
   }
 }
